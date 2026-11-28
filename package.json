@@ -1,0 +1,18 @@
+{
+  "name": "envguard-cli",
+  "version": "0.1.0",
+  "description": "Lightweight zero-dependency CLI to validate .env files against .env.example and generate sanitized templates.",
+  "type": "module",
+  "bin": {
+    "envguard": "./bin/envguard.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["cli", "dotenv", "env", "validation", "developer-tools"],
+  "author": "Rakesh Balara",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
